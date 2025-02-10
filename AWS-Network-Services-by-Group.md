@@ -25,7 +25,7 @@
 ## AWS Client VPN
 * If you need to connect remote team access, you can use AWS Client VPN to securely connect your remote team to AWS and  your on premises resources.
 ## AWS Site-to-Site VPN
-
+* If you need to connect remote offices to AWS, you can use AWS site-to-Site VPN to create secure and encrypted connections quickly.
 # Edge networking
 ## Amazon CloudFront
 * It delivers data, videos, applications and application programming interfaces (API) with lower latency and higher transfer speeds.

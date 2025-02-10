@@ -33,5 +33,9 @@
 * It is the Domain Name System (DNS) for AWS. It sends your customers to  your applications by translating names like google.com into numeric IP address like 192.05.167.1 that computers uses.
 ## AWS Global Accelerator
 * It optimizes your user traffic, from the user to your application.
+
+**Network Security Services that sit at the edge too**
+### AWS Shield Standard
+> AWS Shield Standard defend traffic through an AWS Edge location from distributed detail of service (DDoS) and malicious web attacks at np additional charge to you.
 # Network Security
 # Application Networking

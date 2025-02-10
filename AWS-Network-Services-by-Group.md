@@ -18,6 +18,7 @@
 
 # Hybrid Connectivity
 ## AWS Direct Connect
+* If you need to connect your data center to AWS, you can use AWS Direct Connect to establish a private and dedicate connection.
 ## AWS Cloud WAN
 ## AWS Client VPN
 ## AWS Site-to-Site VPN

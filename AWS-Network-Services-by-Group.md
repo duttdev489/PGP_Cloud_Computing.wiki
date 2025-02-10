@@ -17,6 +17,11 @@
 
 
 # Hybrid Connectivity
+## AWS Direct Connect
+## AWS Cloud WAN
+## AWS Client VPN
+## AWS Site-to-Site VPN
+
 # Edge networking
 ## Amazon CloudFront
 * It delivers data, videos, applications and application programming interfaces (API) with lower latency and higher transfer speeds.

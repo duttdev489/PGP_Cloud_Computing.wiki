@@ -63,6 +63,9 @@ Network security helps to prevent attacks that could degrade your network's resp
 * AWS Network Firewall deploys network security access for your Amazon VPC.
 ## AWS WAF
 * AWS WAF protects your web application from common web exploits.
+
+AWS provides your network and application security teams with services that address their particular protection needs and compliance requirements. AWS network and application protection services add fine-grained protections at the host-level, network-level, and application-level boundaries. 
+
 # Application Networking
 ## Amazon API Gateway
 * Amazon API Gateway creates, maintains, and secures API at any scale.

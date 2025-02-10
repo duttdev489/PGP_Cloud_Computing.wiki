@@ -1,6 +1,6 @@
 # Network Foundations
-## Amazon VPC
-
+## Amazon Virtual Private Cloud (VPC)
+* Amazon Virtual Private Cloud provides a private location to launch AWS resources in an isolated virtual network.
 ## AWS Transit Gateway
 ## AWS Private Link
 # Hybrid Connectivity

@@ -46,9 +46,15 @@ As you build and manage your network on AWS, there are multiple network and appl
 * Inspect and filter traffic to prevent unauthorized access.
 * Enforce fine-grained security policies at every network control point across your organization.
 * Meet compliance requirements.
+
 **Security is a shared responsibility**
+
 **Customer is responsible for the security in the cloud**
+
 **AWS is responsible for the security of the cloud**
+
+Network security helps to prevent attacks that could degrade your network's responsiveness or expose valuable data to unintended individuals. The AWS services grouped as network security, when properly configured, can help maintain your network's high availability and responsiveness. These network security services can be configured for always-on detection and automatic inline threat mitigations to maximize availability and application responsiveness. 
+
 ## AWS Firewall Manager
 * **AWS Firewall Manager** help to centrally configure and manage your firewall rules.
 ## AWS Shield

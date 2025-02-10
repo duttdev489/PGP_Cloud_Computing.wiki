@@ -47,4 +47,5 @@
 ## AWS Network Firewall
 * AWS Network Firewall deploys network security access for your Amazon VPC.
 ## AWS WAF
+* AWS WAF protects your web application from common web exploits.
 # Application Networking

@@ -40,6 +40,15 @@
 ### AWS WAF
 > AWS WAF adds application protection to integrate your own rules or by using **Managed Rules for AWS WAF**.
 # Network Security
+As you build and manage your network on AWS, there are multiple network and application protection services, resources, and tools to:
+
+* Protect your environment.
+* Inspect and filter traffic to prevent unauthorized access.
+* Enforce fine-grained security policies at every network control point across your organization.
+* Meet compliance requirements.
+**Security is a shared responsibility**
+**Customer is responsible for the security in the cloud**
+**AWS is responsible for the security of the cloud**
 ## AWS Firewall Manager
 * **AWS Firewall Manager** help to centrally configure and manage your firewall rules.
 ## AWS Shield

@@ -49,3 +49,9 @@
 ## AWS WAF
 * AWS WAF protects your web application from common web exploits.
 # Application Networking
+## Amazon API Gateway
+* Amazon API Gateway creates, maintains, and secures API at any scale.
+## AWS App Mesh
+* AWS App Mesh connects containers and microservices with application-level networking.
+## AWS Cloud Map
+* AWS Cloud Map discovers access to the most recent resources and services.

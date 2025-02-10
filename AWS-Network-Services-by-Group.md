@@ -9,6 +9,13 @@
 * AWS Transit Gateway is a service to manage and simplify the connection and peering for your Amazon VPCs.
 
 ## AWS Private Link
+* AWS Private Link helps to establish secure and private connectivity between:
+>1.  Amazon VPCs
+>1.  AWS Services within your Region or inside another Amazon VPC
+>1.  And your on premises network
+
+
+
 # Hybrid Connectivity
 # Edge networking
 ## Amazon CloudFront

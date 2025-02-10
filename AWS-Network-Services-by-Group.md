@@ -1,6 +1,7 @@
 # Network Foundations
 ## Amazon Virtual Private Cloud (VPC)
 * Amazon Virtual Private Cloud provides a private location to launch AWS resources in an isolated virtual network.
+* Amazon VPC supports services to monitor your network traffic, like Amazon VPC Flow Logs, Amazon Cloud Watch, and VPC Traffic Monitoring
 ## AWS Transit Gateway
 ## AWS Private Link
 # Hybrid Connectivity

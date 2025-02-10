@@ -23,6 +23,7 @@
 * If you need to connect cloud routing and software-defined wide area networks (SD-WANs), you can use AWS Cloud WAN to provide a central dashboard for making the connections between your offices, data centers, and Amazon VPCs.
 * You can also use Amazon Transit Gateway to connect your Amazon VPCs and on premise networks.
 ## AWS Client VPN
+* If you need to connect remote team access, you can use AWS Client VPN to securely connect your remote team to AWS and  your on premises resources.
 ## AWS Site-to-Site VPN
 
 # Edge networking

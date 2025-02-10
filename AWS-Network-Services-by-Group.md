@@ -41,6 +41,7 @@
 > AWS WAF adds application protection to integrate your own rules or by using **Managed Rules for AWS WAF**.
 # Network Security
 ## AWS Firewall Manager
+* **AWS Firewall Manager ** help to centrally configure and manage your firewall rules.
 ## AWS Shield
 ## AWS Network Firewall
 ## AWS WAF

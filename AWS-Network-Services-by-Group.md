@@ -8,6 +8,8 @@
 ## Amazon CloudFront
 * It delivers data, videos, applications and application programming interfaces (API) with lower latency and higher transfer speeds.
 ## Amazon Route53
+* It is the Domain Name System (DNS) for AWS. It sends your customers to  your applications by translating names like google.com into numeric IP address like 192.05.167.1 that computers uses.
 ## AWS Global Accelerator
+* It optimizes your user traffic, from the user to your application.
 # Network Security
 # Application Networking

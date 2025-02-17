@@ -19,5 +19,5 @@
 > **Transmission Control Protocol(TCP)**
 * TCP is connection Oriented
 > **User Datagram Protocol (UDP)**
-* Connection less
+* UDP is Connection less
 

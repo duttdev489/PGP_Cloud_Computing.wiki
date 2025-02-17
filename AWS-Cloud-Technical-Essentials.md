@@ -72,9 +72,13 @@ A switch is a networking device that connects devices within a local area networ
 Key functions of a switch include:
 
 A.Data Forwarding: Switches receive incoming data packets and forward them only to the specific port connected to the destination device, reducing unnecessary traffic on the network.
+
 B.MAC Address Learning: Switches maintain a MAC address table that maps MAC addresses to their corresponding ports, allowing them to make intelligent forwarding decisions.
+
 C.Collision Domain Segmentation: Each port on a switch creates a separate collision domain, which helps to minimize collisions and improve overall network performance.
+
 D.Multicast and Broadcast Handling: Switches can efficiently handle multicast and broadcast traffic, ensuring that such packets reach all relevant devices without overwhelming the network.
+
 Overall, switches are essential components in modern networks, providing efficient communication and enhancing performance within LANs
 
 ** 8. MAC Address **

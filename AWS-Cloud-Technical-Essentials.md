@@ -81,4 +81,8 @@ Key functions of a switch include:
 
 Overall, switches are essential components in modern networks, providing efficient communication and enhancing performance within LANs
 
-** 8. MAC Address **
+**8.MAC Address**
+* Media Access control
+* A MAC (Media Access Control) address is a unique identifier assigned to network interfaces for communications on a physical network segment. It is used to identify devices at the data link layer (Layer 2) of the OSI model.
+
+

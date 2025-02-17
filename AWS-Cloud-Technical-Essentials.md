@@ -55,3 +55,15 @@
 **Server**
 * Server is a software or hardware device that responds to requests made over a network.
 * Server can serve multiple clients at a time.
+
+** 6. What is a router?**
+A router is a networking device that forwards data packets between computer networks. It connects multiple networks, directing data traffic and ensuring that packets are sent to their intended destinations efficiently. Routers use headers and forwarding tables to determine the best path for data transmission, and they can also provide additional functionalities such as network address translation (NAT), firewall protection, and DHCP services.
+
+Key functions of a router include:
+
+Traffic Management: Routers manage data traffic between networks, helping to prevent congestion and ensuring reliable communication.
+Packet Forwarding: They examine the destination IP address of incoming packets and determine the best route to send them to their destination.
+Interconnectivity: Routers connect different networks, such as a local area network (LAN) to the internet, allowing devices to communicate across different network segments.
+
+** 7. What is a switch?**
+** 8. MAC Address **

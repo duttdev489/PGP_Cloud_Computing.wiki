@@ -30,6 +30,7 @@
 * Request and Response
 
 **3. What is IP Address?**
+
 * Internet Protocol (IP)
 * Helps connect computer to other devices.
 * E.g. 192.168.01 
@@ -39,6 +40,7 @@
 * 128 bits each
 
 **4.What is a Port?**
+
 * A port is an endpoint for the network to communicate.
 * At the software level, a port is a logical construct within an operating system that identifies a specific process or network service.
 * Range 0- 65000
@@ -58,7 +60,7 @@
 * Server is a software or hardware device that responds to requests made over a network.
 * Server can serve multiple clients at a time.
 
-** 6. What is a router?**
+**6. What is a router?**
 
 A router is a networking device that forwards data packets between computer networks. It connects multiple networks, directing data traffic and ensuring that packets are sent to their intended destinations efficiently. Routers use headers and forwarding tables to determine the best path for data transmission, and they can also provide additional functionalities such as network address translation (NAT), firewall protection, and DHCP services.
 
@@ -68,7 +70,7 @@ Traffic Management: Routers manage data traffic between networks, helping to pre
 Packet Forwarding: They examine the destination IP address of incoming packets and determine the best route to send them to their destination.
 Interconnectivity: Routers connect different networks, such as a local area network (LAN) to the internet, allowing devices to communicate across different network segments.
 
-** 7. What is a switch?**
+**7. What is a switch?**
 A switch is a networking device that connects devices within a local area network (LAN) and uses MAC addresses to forward data only to the intended recipient device. Unlike a router, which connects different networks, a switch operates at the data link layer (Layer 2) of the OSI model and is primarily used to manage traffic within a single network.
 
 Key functions of a switch include:

@@ -45,3 +45,11 @@
 
 > With the help of port number OS directs data to the specific application.
 
+**5.What is a Client Server architecture?
+
+* **Client**
+* Client sends a request to server to access the data.
+* Client can only communicate to only one server at a given time.
+* **Server**
+* Server serves the client or provide response to client.
+* Server can serve multiple clients at a time.

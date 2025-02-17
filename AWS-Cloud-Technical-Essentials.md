@@ -4,3 +4,7 @@
 4. Billing and Pricing
 
 * Passing Criteria Minimum 70% 
+
+# Core Concepts and Terminologies
+
+

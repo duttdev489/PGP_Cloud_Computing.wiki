@@ -17,7 +17,7 @@
 
 **2. What are  different protocols in networking?**
 
-**Protocol: **
+**Protocol:**
 
 * combination of rules and standards that define a language that devices can use to communicate.
 > **Transmission Control Protocol(TCP)**

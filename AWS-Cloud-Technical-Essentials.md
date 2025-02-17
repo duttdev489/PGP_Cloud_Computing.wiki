@@ -9,8 +9,15 @@
 
 ## Networking Terminologies
 
-1. **What is a network?**
+**1. What is a network?**
 * 2 or more connected computers for 
 `Sharing resources`
 `Exchanging Data`
 `Enabling electronic communications`
+
+**2. What are  different protocols in networking?**
+> **Transmission Control Protocol(TCP)**
+* TCP is connection Oriented
+> **User Datagram Protocol (UDP)**
+* Connection less
+

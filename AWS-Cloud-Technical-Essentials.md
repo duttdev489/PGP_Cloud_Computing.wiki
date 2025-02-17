@@ -51,6 +51,7 @@
 * Client is a computer connected to a remote computer or server and uses the resources.
 * It sends requests, and receives the response from the server.
 * Client can only communicate to only one server at a given time.
+
 **Server**
 * Server is a software or hardware device that responds to requests made over a network.
 * Server can serve multiple clients at a time.

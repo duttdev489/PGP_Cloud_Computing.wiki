@@ -3,3 +3,4 @@
 3. Technology
 4. Billing and Pricing
 
+* Passing Criteria Minimum 70% 

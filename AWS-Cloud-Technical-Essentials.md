@@ -57,6 +57,7 @@
 * Server can serve multiple clients at a time.
 
 ** 6. What is a router?**
+
 A router is a networking device that forwards data packets between computer networks. It connects multiple networks, directing data traffic and ensuring that packets are sent to their intended destinations efficiently. Routers use headers and forwarding tables to determine the best path for data transmission, and they can also provide additional functionalities such as network address translation (NAT), firewall protection, and DHCP services.
 
 Key functions of a router include:
@@ -66,4 +67,14 @@ Packet Forwarding: They examine the destination IP address of incoming packets a
 Interconnectivity: Routers connect different networks, such as a local area network (LAN) to the internet, allowing devices to communicate across different network segments.
 
 ** 7. What is a switch?**
+A switch is a networking device that connects devices within a local area network (LAN) and uses MAC addresses to forward data only to the intended recipient device. Unlike a router, which connects different networks, a switch operates at the data link layer (Layer 2) of the OSI model and is primarily used to manage traffic within a single network.
+
+Key functions of a switch include:
+
+A.Data Forwarding: Switches receive incoming data packets and forward them only to the specific port connected to the destination device, reducing unnecessary traffic on the network.
+B.MAC Address Learning: Switches maintain a MAC address table that maps MAC addresses to their corresponding ports, allowing them to make intelligent forwarding decisions.
+C.Collision Domain Segmentation: Each port on a switch creates a separate collision domain, which helps to minimize collisions and improve overall network performance.
+D.Multicast and Broadcast Handling: Switches can efficiently handle multicast and broadcast traffic, ensuring that such packets reach all relevant devices without overwhelming the network.
+Overall, switches are essential components in modern networks, providing efficient communication and enhancing performance within LANs
+
 ** 8. MAC Address **

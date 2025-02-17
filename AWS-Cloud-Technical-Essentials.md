@@ -9,7 +9,7 @@
 
 ## Networking Terminologies
 
-1. What is a network?
+1. **What is a network?**
 * 2 or more connected computers for 
 `Sharing resources`
 `Exchanging Data`

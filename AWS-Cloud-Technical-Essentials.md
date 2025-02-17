@@ -45,7 +45,7 @@
 
 > With the help of port number OS directs data to the specific application.
 
-**5.What is a Client Server architecture?
+**5.What is a Client Server architecture?**
 
 **Client**
 * Client is a computer connected to a remote computer or server and uses the resources.

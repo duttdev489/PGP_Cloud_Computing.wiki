@@ -39,6 +39,9 @@
 **4.What is a Port?**
 * A port is an endpoint for the network to communicate.
 * At the software level, a port is a logical construct within an operating system that identifies a specific process or network service.
+* Range 0- 65000
+
 > With the help of IP addresses datagram tracks the destination machine.
+
 > With the help of port number OS directs data to the specific application.
 

@@ -27,3 +27,14 @@
 * If a packet is missing, receiver need to send a request to receive the missing packet.
 * Request and Response
 
+**3. What is IP Address?**
+* Internet Protocol (IP)
+* Helps connect computer to other devices.
+* E.g. 192.168.01 
+> IPV4
+* 16 bits each
+> IPV6
+* 128 bits each
+**4.What is a Port**
+* A port is an endpoint for the network to communicate.
+* At the software level, a port is a logical construct within an operating system that identifies a specific process or network service.

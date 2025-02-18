@@ -105,6 +105,11 @@ Overall, switches are essential components in modern networks, providing efficie
 * Reduce Time
 * Cost Efficient
 * Pay as you go
+* Reliable
+### Disadvantages of the Public Cloud
+* Security Risks 
+* Instabilities :  Security and configuration 
+
 ## Private Cloud
 ## Hybrid Cloud
 ## Community Cloud

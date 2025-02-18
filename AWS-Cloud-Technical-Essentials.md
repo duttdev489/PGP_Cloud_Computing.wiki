@@ -122,4 +122,19 @@ Overall, switches are essential components in modern networks, providing efficie
 * Accessibility
 * Maintenance cost :  IT Team , Time
 ## Hybrid Cloud
+* Mix of both on premise and public cloud or community clouds
+* Control access to data
+* Storing sensitive ( On premises) and non-sensitive data ( on Public cloud)
+
+### Benefits of Hybrid Cloud
+* Flexibility and Control
+* Cost Efficiency
+* Reliability 
+* Improved Versatility
+
+### Disadvantages of Hybrid Cloud
+* Cloud Compatibility 
+* Low performance
+* Complex Integration 
+
 ## Community Cloud

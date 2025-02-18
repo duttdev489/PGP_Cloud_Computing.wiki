@@ -101,6 +101,10 @@ Overall, switches are essential components in modern networks, providing efficie
 ## Public Cloud
 * Services over the internet
 * E.g. Gmail 
+### Benefits of Public Cloud
+* Reduce Time
+* Cost Efficient
+* Pay as you go
 ## Private Cloud
 ## Hybrid Cloud
 ## Community Cloud

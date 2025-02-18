@@ -114,5 +114,12 @@ Overall, switches are essential components in modern networks, providing efficie
 * Primary reason is Security
 * Exclusively used by a single organization
 * Only provide access to authorized users to improve control and data protection for organizations.
+* E.g. Facebook, Google Drive
+### Benefits of Private Cloud
+* Customizable
+* Highly Secure
+### Disadvantages of Private Cloud
+* Accessibility
+* Maintenance cost :  IT Team , Time
 ## Hybrid Cloud
 ## Community Cloud

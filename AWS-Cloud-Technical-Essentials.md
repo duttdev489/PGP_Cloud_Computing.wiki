@@ -138,3 +138,13 @@ Overall, switches are essential components in modern networks, providing efficie
 * Complex Integration 
 
 ## Community Cloud
+### Benefits of Community Cloud
+* Secure
+* Cost Efficient
+* Flexible and Scalable
+* Infrastructure Sharing
+
+### Disadvantages of Community Cloud
+* Slow adoption
+* Fixed bandwidth
+* Complex

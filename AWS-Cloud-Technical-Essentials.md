@@ -110,6 +110,9 @@ Overall, switches are essential components in modern networks, providing efficie
 * Security Risks 
 * Instabilities :  Security and configuration 
 * Less Customizable 
-## Private Cloud
+## Private Cloud/On Premise
+* Primary reason is Security
+* Exclusively used by a single organization
+* Only provide access to authorized users to improve control and data protection for organizations.
 ## Hybrid Cloud
 ## Community Cloud

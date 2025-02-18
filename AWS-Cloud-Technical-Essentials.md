@@ -96,3 +96,9 @@ Overall, switches are essential components in modern networks, providing efficie
 * Flexible
 * Elastic
 * Highly Available and Secure
+
+# Cloud Computing Deployment Models
+## Public Cloud
+## Private Cloud
+## Hybrid Cloud
+## Community Cloud

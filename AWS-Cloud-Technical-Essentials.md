@@ -149,6 +149,8 @@ Overall, switches are essential components in modern networks, providing efficie
 * Fixed bandwidth
 * Complex
 
+
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -222,9 +224,3 @@ Supporta   Multitenants | Only intended for   single tenant | Resource Portabili
 </body>
 
 </html>
-
-***
-
-***
-
-***

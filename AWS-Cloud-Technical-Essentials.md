@@ -99,6 +99,8 @@ Overall, switches are essential components in modern networks, providing efficie
 
 # Cloud Computing Deployment Models
 ## Public Cloud
+* Services over the internet
+* E.g. Gmail 
 ## Private Cloud
 ## Hybrid Cloud
 ## Community Cloud

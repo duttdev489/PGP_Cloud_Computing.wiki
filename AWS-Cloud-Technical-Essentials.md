@@ -89,4 +89,10 @@ Overall, switches are essential components in modern networks, providing efficie
 * Media Access control
 * A MAC (Media Access Control) address is a unique identifier assigned to network interfaces for communications on a physical network segment. It is used to identify devices at the data link layer (Layer 2) of the OSI model.
 
-
+# Need of Cloud Computing
+* Cost Effective
+* Scalable
+* Agility
+* Flexible
+* Elastic
+* Highly Available and Secure

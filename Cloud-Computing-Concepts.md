@@ -15,3 +15,9 @@
 ### Stack
 ### Heap
 ### Registers
+
+# Challenges in Distributing Systems:
+* Failures  
+* Scalability
+* Asynchrony : clock skew and clock drift
+* Concurrency : 1000s of machines interacting with each other accessing the same data.

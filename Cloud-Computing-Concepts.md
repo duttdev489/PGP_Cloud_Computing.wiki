@@ -7,3 +7,6 @@
 * On-Demand Access
 * Data-intensive
 * New Programming
+## Operating System
+## Distributed System
+* is a collection of entities, each of which is Autonomous, programmable, Asynchronous and failure prone, and which communicate through an unreliable communication medium.

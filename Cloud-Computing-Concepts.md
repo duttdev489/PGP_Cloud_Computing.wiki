@@ -35,11 +35,11 @@
 
 # Yet Another Resource Manager (YARN)
 
-* Global Resource Manager (RM)
+##  Global Resource Manager (RM)
 > Scheduling
-* Per-Server Node Manager (NM)
+## Per-Server Node Manager (NM)
 >  Daemon and Server Specific functions
-* Per-Application(job) Application Master (AM)
+## Per-Application(job) Application Master (AM)
 > Container Negotiation with RM and NMs
 
 > Detecting task failures of that job

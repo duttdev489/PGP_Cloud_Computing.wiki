@@ -32,3 +32,15 @@
 * Processes set of all records in batches
 * ( +16 (+ 9 (+ 4  1) ) )  output is 30
 * Reduce Task's input is sorted( e.g., Merge sort)
+
+# Yet Another Resource Manager (YARN)
+
+* Global Resource Manager (RM)
+> Scheduling
+* Per-Server Node Manager (NM)
+>  Daemon and Server Specific functions
+* Per-Application(job) Application Master (AM)
+> Container Negotiation with RM and NMs
+> Detecting task failures of that job
+
+

@@ -26,6 +26,9 @@
 ## Map 
 * Processes each record sequentially and independently
 *  map square (1,2,3,4) --> (1,4,9,16)
+* Map task's output is sorted ( e.g., Quick sort)
+
 ## Reduce
 * Processes set of all records in batches
 * ( +16 (+ 9 (+ 4  1) ) )  output is 30
+* Reduce Task's input is sorted( e.g., Merge sort)

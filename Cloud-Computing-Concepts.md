@@ -2,3 +2,8 @@
 # Infrastructure As a Service (IaaS)
 # Platform as a Service (PaaS)
 # Software as a Service (SaaS)
+# Cloud Computing 
+* Scale
+* On-Demand Access
+* Data-intensive
+* New Programming

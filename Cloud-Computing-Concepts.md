@@ -41,6 +41,7 @@
 >  Daemon and Server Specific functions
 * Per-Application(job) Application Master (AM)
 > Container Negotiation with RM and NMs
+
 > Detecting task failures of that job
 
 

@@ -21,3 +21,11 @@
 * Scalability
 * Asynchrony : clock skew and clock drift
 * Concurrency : 1000s of machines interacting with each other accessing the same data.
+
+# MapReduce
+## Map 
+* Processes each record sequentially and independently
+*  map square (1,2,3,4) --> (1,4,9,16)
+## Reduce
+* Processes set of all records in batches
+* ( +16 (+ 9 (+ 4  1) ) )  output is 30

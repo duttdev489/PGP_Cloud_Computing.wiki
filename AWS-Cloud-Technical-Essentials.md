@@ -266,7 +266,8 @@ Vendor manage everything that includes:
 
 ### Performance Efficiency
 * Ability to use compute resources efficiently to meet your system requirements
-Design Principles:
+**Design Principles:**
+
 1. Advanced technology
 2. Global In minutes
 3.Serverless infrastructure
@@ -274,12 +275,31 @@ Design Principles:
 5.Mechanical Sympathy
 
 **Factor affecting to performance efficiency**
+
 1. Selection
-2.Moniroting
-3.Review
-4.Trade off
+2. Monitoring
+3. Review
+4. Trade off
 
 ### Cost Optimization
+Ability to run system to deliver business values at lowest prices.
+**Design Principles:**
+1. Pay only for what you use
+2. Measure your efficiency
+3. Manage application level service
+4. Manage cost of ownership
+
+The goal is to reduce high costs:
+
+**Used tool to calculate your cost**
+
+**Use cost effective resources**
+
+**Matching supply on demand**
+
+**Optimizing overtime**
+
+
 ### Sustainability
 
 ## Design principle and best practices using cloud

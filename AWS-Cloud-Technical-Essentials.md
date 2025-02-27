@@ -218,9 +218,16 @@ Vendor manage everything that includes:
 ### Operational Excellence
 * To deliver business value and enhancing processes.
 * Steps to make robust architecture
-**Prepare**
-**Operate**
-**Evolve**
+
+> **Prepare**
+
+> **Operate**
+
+> **Evolve**
+
+* Manage and automate the modifications
+* React to events
+* To handle day to day activities effectively
 
 ### 
 ### 

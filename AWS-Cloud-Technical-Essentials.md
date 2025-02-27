@@ -231,6 +231,7 @@ Vendor manage everything that includes:
 
 ### Security 
 * Ability to protect your information, your system and assets
+
 **How do you design systems with high security?**
 >  Strong identity foundation
 
@@ -256,10 +257,17 @@ Vendor manage everything that includes:
 
 > Incident responses
 
-### 
-### 
-### 
-### 
+###  Reliability
+* Ability to protect your information
+*  Ability of system recover from infrastructure or service disruption
+* dynamically acquire computing resources
+* Mitigate destructions such as misconfiguration or transient network issues.
+* Focus on Preventing and recovering
+
+### Performance Efficiency
+### Cost Optimization
+### Sustainability
+
 ## Design principle and best practices using cloud
 
 ### Scalable

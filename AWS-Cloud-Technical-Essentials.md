@@ -265,6 +265,20 @@ Vendor manage everything that includes:
 * Focus on Preventing and recovering
 
 ### Performance Efficiency
+* Ability to use compute resources efficiently to meet your system requirements
+Design Principles:
+1. Advanced technology
+2. Global In minutes
+3.Serverless infrastructure
+4.Serverless architecture
+5.Mechanical Sympathy
+
+**Factor affecting to performance efficiency**
+1. Selection
+2.Moniroting
+3.Review
+4.Trade off
+
 ### Cost Optimization
 ### Sustainability
 

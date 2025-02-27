@@ -248,6 +248,14 @@ Vendor manage everything that includes:
 
 > Tools to automate detection
 
+> Detective control
+
+> Infrastructure Protection
+
+> Data protection
+
+> Incident responses
+
 ### 
 ### 
 ### 

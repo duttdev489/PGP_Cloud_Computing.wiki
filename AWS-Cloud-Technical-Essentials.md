@@ -210,3 +210,31 @@ Vendor manage everything that includes:
 * Runtime
 * Data
 * Applications
+
+
+# Cloud Architecture Design Principles
+
+## Well Architected Framework
+### Operational Excellence
+* To deliver business value and enhancing processes.
+* Steps to make robust architecture
+**Prepare**
+**Operate**
+**Evolve**
+
+### 
+### 
+### 
+### 
+### 
+## Design principle and best practices using cloud
+
+### Scalable
+### Disposable Resources
+### Automation
+### Autoscaling
+### Loose Coupling
+### Serverless Storage
+
+
+

@@ -229,7 +229,25 @@ Vendor manage everything that includes:
 * React to events
 * To handle day to day activities effectively
 
-### 
+### Security 
+* Ability to protect your information, your system and assets
+**How do you design systems with high security?**
+>  Strong identity foundation
+
+>  Enable transability
+
+> Up to date system
+
+> Automate Security practices
+
+> Enable Encryption
+
+> Keep people away from data
+
+> Allow security events
+
+> Tools to automate detection
+
 ### 
 ### 
 ### 

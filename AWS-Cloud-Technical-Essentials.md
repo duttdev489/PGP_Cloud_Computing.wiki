@@ -199,3 +199,14 @@ Customer manage everything that includes:
 ### Customer Manage
 * Data
 * Applications
+## Software as a Service
+Vendor manage everything that includes:
+* Networking
+* Storage
+* Servers
+* Virtualization
+* O/S
+* Middleware
+* Runtime
+* Data
+* Applications

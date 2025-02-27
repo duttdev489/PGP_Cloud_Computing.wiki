@@ -149,4 +149,53 @@ Overall, switches are essential components in modern networks, providing efficie
 * Fixed bandwidth
 * Complex
 
+## Cloud Computing Service Model
+## Software as a Service (SaaS)
+* Gmail
+* if you use public transport to travel no need to worry about services
+## Platform as a Service (PaaS)
+* Elastic Beanstalk
+* Renting ola for a short trip, no fuel cost, no driving 
+## Infrastructure as a Service (IaaS)
+* Elastic Compute Cloud (EC2)
+* Rent a Car for a trip for 6 days
 
+
+## On Premise:
+Customer manage everything that includes:
+* Networking
+* Storage
+* Servers
+* Virtualization
+* O/S
+* Middleware
+* Runtime
+* Data
+* Applications
+
+## IaaS
+
+### Vendor Manage
+* Networking
+* Storage
+* Servers
+* Virtualization
+### Customer Manage
+* O/S
+* Middleware
+* Runtime
+* Data
+* Applications
+## PaaS
+
+### Vendor Manage
+* Networking
+* Storage
+* Servers
+* Virtualization
+* O/S
+* Middleware
+* Runtime
+### Customer Manage
+* Data
+* Applications
